@@ -3,7 +3,7 @@
 <!DOCTYPE>
 <html lang="eng">
 <head>
- <meta charset="UTF-*">
+ <meta charset="UTF-8*">
  <meta name="viewport"content="width=device-width,initial-scale="1.0">
  <meta http-equiv="X-UA-compatible"context="ie=edge">
  <link rel="[cobrinha.scrippt.js](https://github.com/ReginaL10/cobrinha/wiki/cobrinha.script.js)">
