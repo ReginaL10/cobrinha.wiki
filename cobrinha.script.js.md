@@ -19,6 +19,7 @@ context.Rect (snake [i].x, snake[i].y, box, box);
 }
 document.addEventListener('keydown',update);
 function updat (Event){
+
 if(event.keyCode==37 && direction !="right") direction="left";
 if(event.keyCode==38 && direction !="down") direction="up;
 if(event.keyCode==39 &&  direction !="left") direction="right";
@@ -32,15 +33,21 @@ if(snake[0].y < 0 && direction == "up") snake[0].y = 16*box;
 
 criar BG;
 criar cobrinha();
+drawFood ();
 }
-let  snake x= snake (0), x;
-let snake y= snake (0), y;
+let  snake x= snake [0], x;
+let snake y= snake [0], y;
 
 if (Direction== "rigth") snakex += box;
 if (Direction== "left") snakeX -= box;
 if (Direction== "up") snake-=box;
 if (Direction== "down") snake +=box;
+if (snakeX!= food.x II snakeY != food.y){
 snake.pop();
+}
+else{food.x=Math.floor(Math.random ()*15+1)*box;
+     food.y= Math.floor(Math.random ()*15+1)*box;
+}
 
 let newHead= {
 x: snakex,
