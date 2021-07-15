@@ -10,5 +10,6 @@
  <Tittle> Snake Game </Tittle>
 </head>
 <body>
+<h1>Shake Game<\h1>
 <canvas id="snake" width="400" height="400"></canvas>
 </body>
